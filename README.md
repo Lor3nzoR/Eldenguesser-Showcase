@@ -22,6 +22,14 @@ Developed as a university team project, it subsequently became the subject of my
 | Maximum score | 25,000 points |
 | Team size | 3 developers |
 
+<p align="center">
+  <img src="assets/gameplay.png" alt="Gameplay interface and interactive map" width="85%">
+</p>
+
+<p align="center">
+  <em>Gameplay interface, interactive map and round controls.</em>
+</p>
+
 ## My contributions
 
 My work focused on the game lifecycle, scoring system, data persistence and global leaderboard.
@@ -33,6 +41,14 @@ My work focused on the game lifecycle, scoring system, data persistence and glob
 - Transactional storage of game results in PostgreSQL.
 - Global leaderboard, filtering and pagination.
 - Functional testing and identification of score integrity limitations.
+
+<p align="center">
+  <img src="assets/game-results.png" alt="Game results and round history" width="75%">
+</p>
+
+<p align="center">
+  <em>Final game summary and detailed round history.</em>
+</p>
 
 ## System architecture
 
@@ -69,7 +85,15 @@ The Fisher–Yates algorithm is used to shuffle eligible locations and prevent r
 
 The scoring system uses Euclidean distance and an exponential decay function normalized by the map diagonal.
 
-This approach rewards accurate guesses while keeping scoring consistent with the scale of the map.
+This approach rewards accurate guesses while keeping scoring consistent with proportional changes in map scale.
+
+<p align="center">
+  <img src="assets/scoring-curve.png" alt="Normalized exponential scoring function" width="85%">
+</p>
+
+<p align="center">
+  <em>Relationship between normalized distance error and round score.</em>
+</p>
 
 ### Transactional data persistence
 
@@ -81,7 +105,15 @@ Commit and rollback mechanisms ensure that incomplete database operations do not
 
 The application exchanges JSON and XML data through asynchronous HTTP requests.
 
-Leaderboard retrieval is coordinated with the completion of database transactions to prevent outdated results from being displayed after a game.
+Leaderboard retrieval is coordinated with the completion of database transactions so that updated results can be displayed without reloading the entire page.
+
+<p align="center">
+  <img src="assets/leaderboard.png" alt="Global leaderboard and match details" width="80%">
+</p>
+
+<p align="center">
+  <em>Global leaderboard with filtering, pagination and detailed match results. Player nicknames have been anonymized.</em>
+</p>
 
 ### Data integrity and security considerations
 
@@ -119,5 +151,7 @@ A proposed architectural improvement is to move score verification to the server
 This repository is a technical showcase of my individual contribution to a collaborative academic project.
 
 The original source code remains private and is not distributed through this repository.
+
+The screenshots and technical illustrations are taken from my Bachelor's thesis.
 
 [Explore the live application](https://eldenguesser.alwaysdata.net/)
