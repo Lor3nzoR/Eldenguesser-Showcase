@@ -154,4 +154,12 @@ The original source code remains private and is not distributed through this rep
 
 The screenshots and technical illustrations are taken from my Bachelor's thesis.
 
+## Disclaimer
+
+EldenGuesser is an unofficial, non-commercial academic project developed for educational purposes.
+
+This project is not affiliated with or endorsed by FromSoftware or Bandai Namco Entertainment.
+
+Elden Ring and its associated intellectual property belong to their respective rights holders.
+
 [Explore the live application](https://eldenguesser.alwaysdata.net/)
